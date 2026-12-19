@@ -57,3 +57,31 @@ docker run -p 5001:5001 shipsafe-app
 ## Next steps
 
 Terraform for infrastructure as code, and cloud deployment.
+
+## Screenshots
+
+**ArgoCD (GitOps sync)**
+![ArgoCD](docs/argocd.png)
+
+**Grafana dashboard**
+![Grafana](docs/grafana.png)
+
+**Failed deploy detected (new pod stuck, old pods still serving)**
+![Broken pod](docs/broken-pod.png)
+
+**Discord alert**
+![Discord alert](docs/discord-alert.png)
+
+## Screenshots
+
+**ArgoCD (GitOps sync)**
+![ArgoCD](docs/argocd.png)
+
+**Grafana dashboard**
+![Grafana](docs/grafana.png)
+
+**Failed deploy detected (new pod stuck, old pods still serving)**
+![Broken pod](docs/broken-pod.png)
+
+**Discord alert**
+![Discord alert](docs/discord-alert.png)
