@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: shipsafe
-          image: ghcr.io/nishitabuilds/shipsafe-app:broken
+          image: ghcr.io/nishitabuilds/shipsafe-app:latest
           ports:
             - containerPort: 5001
           readinessProbe:
