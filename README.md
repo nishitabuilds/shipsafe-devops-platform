@@ -52,7 +52,6 @@ docker run -p 5001:5001 shipsafe-app
 - **Compromised Trivy action tag:** the pinned version was removed after a supply-chain attack, so I moved to a verified safe version.
 - **Image pull failures in Kubernetes:** the registry package was private, and flaky downloads cut layers off. I made the package public and pre-pulled the images.
 - **Port conflicts on macOS:** AirPlay used port 5000, so I moved the app to 5001.
-- **Alert never fired:** the first rule watched unavailable replicas, but the old pods stayed healthy. I rewrote it to watch failing pods.
 
 ## Next steps
 
@@ -63,7 +62,7 @@ Terraform for infrastructure as code, and cloud deployment.
 **ArgoCD (GitOps sync)**
 ![ArgoCD](docs/argocd.png)
 
-**Grafana dashboard**
+**Grafana alert rule (sends to Discord)**
 ![Grafana](docs/grafana.png)
 
 
@@ -75,7 +74,7 @@ Terraform for infrastructure as code, and cloud deployment.
 **ArgoCD (GitOps sync)**
 ![ArgoCD](docs/argocd.png)
 
-**Grafana dashboard**
+**Grafana alert rule (sends to Discord)**
 ![Grafana](docs/grafana.png)
 
 
