@@ -23,7 +23,7 @@ jobs:
         run: docker build -t shipsafe-app ./app
 
       - name: Scan image for vulnerabilities
-        uses: aquasecurity/trivy-action@0.28.0
+        uses: aquasecurity/trivy-action@0.35.0
         with:
           image-ref: shipsafe-app
           severity: CRITICAL,HIGH
