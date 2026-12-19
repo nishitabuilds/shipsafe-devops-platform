@@ -66,8 +66,6 @@ Terraform for infrastructure as code, and cloud deployment.
 **Grafana dashboard**
 ![Grafana](docs/grafana.png)
 
-**Failed deploy detected (new pod stuck, old pods still serving)**
-![Broken pod](docs/broken-pod.png)
 
 **Discord alert**
 ![Discord alert](docs/discord-alert.png)
@@ -80,8 +78,6 @@ Terraform for infrastructure as code, and cloud deployment.
 **Grafana dashboard**
 ![Grafana](docs/grafana.png)
 
-**Failed deploy detected (new pod stuck, old pods still serving)**
-![Broken pod](docs/broken-pod.png)
 
 **Discord alert**
 ![Discord alert](docs/discord-alert.png)
